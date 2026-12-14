@@ -16,7 +16,7 @@
       path: name,
       title,
       event: true,
-      no_session: true
+      referrer: ""
     };
     if (typeof window.goatcounter.count === "function") {
       window.goatcounter.count(event);
