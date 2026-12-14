@@ -9,3 +9,9 @@ Static personal website intended for GitHub Pages as the user site `https://maxi
 3. Open **Settings → Pages**.
 4. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/(root)`, then save.
 5. The site will be available at `https://maximilianeberlein.github.io/` after deployment completes.
+
+## Privacy-friendly analytics
+
+This site is set up for GoatCounter, a free hosted analytics service for reasonable personal-site traffic. Its tracker does not use browser cookies or local storage. It reports visits, referrers, country-level location, and custom events for viewed sections, opened projects/content groups, selected hobby tabs, and video starts. The hosted service uses the request IP and browser details transiently to estimate unique visits, then stores aggregate results rather than those raw values.
+
+The tracker is configured for `https://meberlein.goatcounter.com/count` and loads on both HTML pages. Publish the site to begin collecting data. Data collection is cookieless; local privacy and disclosure rules can still vary by visitor location.
